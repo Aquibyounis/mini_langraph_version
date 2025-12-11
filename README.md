@@ -149,6 +149,21 @@ And logs include:
 ```
 "Loop limit reached"
 ```
+---
+## 🚧 Improvements With More Time
+
+If more time were available, I would extend the engine with:
+
+- Persistent graph storage using a production DB (PostgreSQL).
+- A frontend UI for visual node/edge editing (mini n8n/LangGraph UI).
+- Parallel node execution and branching paths.
+- Richer condition logic and safer sandbox evaluation.
+- Auto-fixing nodes that iteratively modify state for convergence.
+- Plugin system for dynamically loading new tools without restart.
+- Execution timeline + node profiling dashboard.
+- Retry logic, node timeouts, and error-handling paths.
+
+These enhancements would move the project closer to a feature complete workflow engine like LangGraph.
 
 ---
 
